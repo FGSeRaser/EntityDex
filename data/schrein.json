@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-01T02:06:08.509Z",
+ "aktualisiert": "2026-12-02T02:34:04.430Z",
  "daten": {
-  "id": 620,
+  "id": 621,
   "perks": [
    {
-    "id": "HexBloodFavor",
+    "id": "BloodHound",
     "bloodpoints": 100000,
     "shards": 2000
    },
    {
-    "id": "K34P01",
+    "id": "K26P01",
     "bloodpoints": 100000,
     "shards": 2000
    },
    {
-    "id": "S41P01",
+    "id": "S34P02",
     "bloodpoints": 100000,
     "shards": 2000
    },
    {
-    "id": "S46P02",
+    "id": "SecondWind",
     "bloodpoints": 100000,
     "shards": 2000
    }
   ],
-  "start": 1795532400,
-  "end": 1796137199
+  "start": 1796137200,
+  "end": 1796741999
  }
 }
