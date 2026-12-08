@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-08T02:01:48.284Z",
+ "aktualisiert": "2026-12-08T18:29:30.263Z",
  "daten": {
-  "id": 621,
+  "id": 622,
   "perks": [
    {
-    "id": "BloodHound",
+    "id": "Agitation",
     "bloodpoints": 100000,
     "shards": 2000
    },
    {
-    "id": "K26P01",
+    "id": "K33P02",
     "bloodpoints": 100000,
     "shards": 2000
    },
    {
-    "id": "S34P02",
+    "id": "S41P02",
     "bloodpoints": 100000,
     "shards": 2000
    },
    {
-    "id": "SecondWind",
+    "id": "S44P03",
     "bloodpoints": 100000,
     "shards": 2000
    }
   ],
-  "start": 1796137200,
-  "end": 1796741999
+  "start": 1796742000,
+  "end": 1797346799
  }
 }

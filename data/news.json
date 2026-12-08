@@ -1,6 +1,14 @@
 {
- "aktualisiert": "2026-12-08T02:01:52.196Z",
+ "aktualisiert": "2026-12-08T18:29:33.883Z",
  "daten": [
+  {
+   "titel": "10.3.2 | Bugfix Patch",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591880",
+   "datum": "2026-12-08T16:00:46.000Z",
+   "quelle": "Community Announcements",
+   "text": "ContentKiller UpdatesThe TerrifierReduced Bag of Toys cooldown to 8s. (was 10s)Reduced the maximum Deadliness cap for Toys to 5 points. (was 6 points)Endurance now protects Survivors from damage but no longer prevents Torture. The most recently applied Torture effect will still afflict the Survivor.Flail can now hit multiple Survivors and obstructions doesn't end the swing.Reduced the cooldown reduction effect of the Duct Tape addon to 3s. (was 4s)Bone Chill EventThe Bone Chill in-game event is live NOW and will run until January 5, 2027 at 11:00 AM ET.Chaos Shuffle ModifierChaos shuffle is returning! The event will be live from January 12 to 19, 2027.Bug FixesAudioFixed an issue where the Basic Attack's tap sound effect could still be heard while The Terrifier's power was on cooldown.Fixed an issue where a specific sound effect was missing when a Killer interrupted a Survivor during a vault or found them in a locker.Fixed an issue where Survivor grunts overlapped when removing a reverse bear trap.Fixed an issue where Survivor grunts overlapped when failing skill checks in a Cage of Atonement or Cage of Corruption.Fixed an issue where Survivor grunts overlapped when stunning a Kill",
+   "tags": []
+  },
   {
    "titel": "10.3.1 | Bugfix Patch",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004040",
@@ -191,14 +199,6 @@
    "datum": "2026-10-06T14:33:04.000Z",
    "quelle": "Community Announcements",
    "text": "FeaturesSurvivor Intent SystemSurvivors can send and receive text messages during a matchBy pressing and holding the scroll-button when using a Mouse, or the right d-pad input on controllers, players can open the messages wheel8 messages are available for players to select and sendHovering the message, and releasing scroll-button/right, will send the messageInputs are customizableSent messages are shown to all Survivors, next to their information on the left side of the screenMessages are predefinedPlayers can customize on Settings their messages selectionOn Match Details, Players can mute and unmute any other player during a matchMuting is not communicated to the muted playerOn Settings, players can deactivate the system, if they want to opt outOn Match Details, Players that have deactivated the system are marked with a \"no\" icon to surface that they have opted outFor reducing spamming, a 1s cooldown is applied when players send messages too quicklyIf a player keeps spamming, their cooldown will increase up to 5 secondsWaiting before sending new messages will reset the cooldown to its shortest durationThe \"Gameplay\" section has been added to SettingsThe options for the system are ",
-   "tags": []
-  },
-  {
-   "titel": "Developer Update | 10.2.0 PTB to Live Changes",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656394283",
-   "datum": "2026-10-05T18:00:20.000Z",
-   "quelle": "Community Announcements",
-   "text": "With the release of 10.2.0 just around the corner, we wanted to take some time to talk to you about a handful of the many changes that will be happening from PTB to the Live release - and a few changes that won’t. We want to thank everyone who took the time during the PTB to share their thoughts, as we always take your feedback very seriously when it comes time to make these changes. A look at some changes Shoulder the Burden Removed the deactivation condition for other Survivors.  Dev note: We understand your concerns around the impact of the condition of this perk deactivating after one use for all Survivors for solo players who cannot communicate. Therefore, we have removed this limitation. This is Not Happening Removed the Great basic Skill Check zone increase.  Dev note: We noticed the concerns about This is Not Happening when combined with Hyperfocus, and as a result have decided to remove the great basic skill check zone.   Dark Arrogance Basic-attack cooldown no longer affects successful hits.  Dev note: We saw your feedback that Killers were recovering from attacks – including successful hits – too quickly on the PTB, which ended up making chases feel too short. One of the",
    "tags": []
   }
  ]
