@@ -1,6 +1,19 @@
 {
- "aktualisiert": "2026-12-10T03:04:12.149Z",
+ "aktualisiert": "2026-12-10T22:47:26.187Z",
  "daten": [
+  {
+   "titel": "Live Balance Update | December 10, 2026",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115177",
+   "datum": "2026-12-10T16:03:39.000Z",
+   "quelle": "Community Announcements",
+   "text": "It’s time once again to activate the Backend Tunables system, albeit with a slightly new name for the updates themselves; say hello to Live Balance Updates! This time, we're tackling a few different areas that have been on our radar. From a previously teased nerf to The Judgment, to some buffs to Killers with high pick rates who are underperforming, to a suite of adjustments for The Skull Merchant, there’s a lot to dig into here! As a reminder, this update doesn’t require a download and is applied to all platforms, but players will need to restart their game for the changes to take effect. We’re keeping a close eye on these changes, so please share any and all feedback with us!  The Judgment Decreased Zealous duration to 30s (was 60s) Increased Divine Light cooldown to 8s (was 6) Dev note: The Judgment has been a top performer since its release. The Zealous state grants the ability to redirect Divine Light, making it even more powerful than it already is. By decreasing Zealous' duration, players will need to prioritize quicker follow ups to keep it active. Additionally, Divine Light has a very low cooldown for how strong it is, so we're increasing that to give Survivors more breath",
+   "tags": [
+    "patchnotes",
+    "mod_reviewed",
+    "ModAct_1827889981_1796921127_0",
+    "mod_require_rereview"
+   ]
+  },
   {
    "titel": "10.3.2 | Bugfix Patch",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591880",
@@ -183,22 +196,6 @@
    "datum": "2026-10-13T09:00:00.000Z",
    "quelle": "SteamDB",
    "text": "* STAR WARS: Galactic Racer™; * EA SPORTS FC™ 27; * Steam Deck; * Gears of War: E-Day; * Risk of Rain 2; * ARC Raiders; * Risk of Rain 2: Hallowed Concepts; * Dead by Daylight; * Dragon's Dogma 2; * Clive Barker's Hellraiser: Revival; * excluding free to play games View top 100 on SteamDB",
-   "tags": []
-  },
-  {
-   "titel": "Dead by Daylight's Nier Automata crossover brings 2B to The Fog, and I really hope this heralds a sequel",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1845383656396784",
-   "datum": "2026-10-06T15:00:14.000Z",
-   "quelle": "PCGamesN",
-   "text": "While there's still no news on a new Nier game, Dead by Daylight's newest cosmetic collab, which features 2B, is easily the next-best thing. Read the full story on PCGamesN: Dead by Daylight's Nier Automata crossover brings 2B to The Fog, and I really hope this heralds a sequel",
-   "tags": []
-  },
-  {
-   "titel": "10.2.0 | Mid-Chapter",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396647",
-   "datum": "2026-10-06T14:33:04.000Z",
-   "quelle": "Community Announcements",
-   "text": "FeaturesSurvivor Intent SystemSurvivors can send and receive text messages during a matchBy pressing and holding the scroll-button when using a Mouse, or the right d-pad input on controllers, players can open the messages wheel8 messages are available for players to select and sendHovering the message, and releasing scroll-button/right, will send the messageInputs are customizableSent messages are shown to all Survivors, next to their information on the left side of the screenMessages are predefinedPlayers can customize on Settings their messages selectionOn Match Details, Players can mute and unmute any other player during a matchMuting is not communicated to the muted playerOn Settings, players can deactivate the system, if they want to opt outOn Match Details, Players that have deactivated the system are marked with a \"no\" icon to surface that they have opted outFor reducing spamming, a 1s cooldown is applied when players send messages too quicklyIf a player keeps spamming, their cooldown will increase up to 5 secondsWaiting before sending new messages will reset the cooldown to its shortest durationThe \"Gameplay\" section has been added to SettingsThe options for the system are ",
    "tags": []
   }
  ]
