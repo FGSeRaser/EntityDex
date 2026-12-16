@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-15T13:58:27.059Z",
+ "aktualisiert": "2026-12-16T07:27:33.192Z",
  "daten": {
-  "id": 622,
+  "id": 623,
   "perks": [
    {
-    "id": "Agitation",
+    "id": "Coulrophobia",
     "bloodpoints": 100000,
     "shards": 2000
    },
    {
-    "id": "K33P02",
+    "id": "K42P02",
     "bloodpoints": 100000,
     "shards": 2000
    },
    {
-    "id": "S41P02",
+    "id": "S30P02",
     "bloodpoints": 100000,
     "shards": 2000
    },
    {
-    "id": "S44P03",
+    "id": "S33P02",
     "bloodpoints": 100000,
     "shards": 2000
    }
   ],
-  "start": 1796742000,
-  "end": 1797346799
+  "start": 1797346800,
+  "end": 1797951599
  }
 }
