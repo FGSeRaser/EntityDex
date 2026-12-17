@@ -1,6 +1,16 @@
 {
- "aktualisiert": "2026-12-17T13:07:58.471Z",
+ "aktualisiert": "2026-12-17T22:06:45.362Z",
  "daten": [
+  {
+   "titel": "Live Balance Update | December 17, 2026",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730017",
+   "datum": "2026-12-17T15:02:46.000Z",
+   "quelle": "Community Announcements",
+   "text": "As the end of the year approaches, we wanted to leave you with one more Live Balance treat. Building on last week's changes, a combination of internal Killer data and your feedback (seriously, thank you!) has helped shape some additional tweaks to those Killers. It's important to remember that while the Backend Tunables system allows us to make small number adjustments to Killers and basekit values, the system doesn't support addons yet, so if you're jonesing for addon changes, these would have to wait for a full patch release. With that said, grab a warm drink (I'll be over here with a peppermint mocha) and read on for the latest batch of Live Balance changes!  The Legion Increased Feral Frenzy gauge recharge to 14s (was 13s) Decreased base Feral Frenzy movement speed to 5.4 m/s (was 5.6 m/s) Dev note: The combination of both the base Feral Frenzy movement speed and cooldown reduction had a positive impact on overall Kill Rate for The Legion (great!) However, some addons synergize too well with these changes (notably Never-Sleep Pills). Since we aren’t able to adjust the addons at the core of this with Backend Tunables, we’re decreasing the base movement speed while in Frenzy and ",
+   "tags": [
+    "patchnotes"
+   ]
+  },
   {
    "titel": "Steam Global Top Sellers for week of 8 Dec — 15 December 2026",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1851729137133696",
