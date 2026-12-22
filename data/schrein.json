@@ -1,30 +1,30 @@
 {
- "aktualisiert": "2026-12-22T14:03:25.058Z",
+ "aktualisiert": "2026-12-22T21:01:14.269Z",
  "daten": {
-  "id": 623,
+  "id": 624,
   "perks": [
    {
-    "id": "Coulrophobia",
+    "id": "BoilOver",
     "bloodpoints": 100000,
     "shards": 2000
    },
    {
-    "id": "K42P02",
+    "id": "HexRetribution",
     "bloodpoints": 100000,
     "shards": 2000
    },
    {
-    "id": "S30P02",
+    "id": "K26P03",
     "bloodpoints": 100000,
     "shards": 2000
    },
    {
-    "id": "S33P02",
+    "id": "S25P03",
     "bloodpoints": 100000,
     "shards": 2000
    }
   ],
-  "start": 1797346800,
-  "end": 1797951599
+  "start": 1797951600,
+  "end": 1798556399
  }
 }
