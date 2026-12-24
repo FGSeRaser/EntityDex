@@ -1,35 +1,35 @@
 {
- "aktualisiert": "2026-12-24T06:08:57.865Z",
+ "aktualisiert": "2026-12-24T13:55:58.165Z",
  "quellen": {
   "schrein": {
    "ok": true,
-   "zeit": "2026-12-24T06:07:17.787Z",
-   "ms": 10483
+   "zeit": "2026-12-24T13:54:54.352Z",
+   "ms": 659
   },
   "events": {
-   "ok": false,
-   "fehler": "fetch failed",
-   "letzteDaten": "2026-12-23T22:57:53.644Z"
+   "ok": true,
+   "zeit": "2026-12-24T13:54:54.951Z",
+   "ms": 598
   },
   "rangreset": {
-   "ok": false,
-   "fehler": "fetch failed",
-   "letzteDaten": "2026-12-23T22:57:54.201Z"
+   "ok": true,
+   "zeit": "2026-12-24T13:54:55.550Z",
+   "ms": 598
   },
   "perks": {
-   "ok": false,
-   "fehler": "fetch failed",
-   "letzteDaten": "2026-12-23T22:57:55.162Z"
+   "ok": true,
+   "zeit": "2026-12-24T13:54:56.433Z",
+   "ms": 883
   },
   "charaktere": {
-   "ok": false,
-   "fehler": "fetch failed",
-   "letzteDaten": "2026-12-23T22:57:56.728Z"
+   "ok": true,
+   "zeit": "2026-12-24T13:54:57.592Z",
+   "ms": 1159
   },
   "news": {
    "ok": true,
-   "zeit": "2026-12-24T06:07:58.112Z",
-   "ms": 269
+   "zeit": "2026-12-24T13:54:57.933Z",
+   "ms": 341
   },
   "killswitch": {
    "ok": false,
@@ -43,18 +43,18 @@
   },
   "patches": {
    "ok": true,
-   "zeit": "2026-12-24T06:08:08.424Z",
-   "ms": 111
+   "zeit": "2026-12-24T13:55:08.191Z",
+   "ms": 113
   },
   "deutsch": {
    "ok": true,
-   "zeit": "2026-12-24T06:08:12.005Z",
-   "ms": 3581
+   "zeit": "2026-12-24T13:55:11.847Z",
+   "ms": 3656
   },
   "bilder": {
    "ok": true,
-   "zeit": "2026-12-24T06:08:57.865Z",
-   "ms": 45860
+   "zeit": "2026-12-24T13:55:58.165Z",
+   "ms": 46318
   }
  }
 }

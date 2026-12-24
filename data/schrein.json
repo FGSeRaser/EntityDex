@@ -1,35 +1,30 @@
 {
- "aktualisiert": "2026-12-24T06:07:17.786Z",
+ "aktualisiert": "2026-12-24T13:54:54.351Z",
  "daten": {
-  "id": 636,
-  "quelle": "nightlight.gg",
+  "id": 624,
   "perks": [
    {
-    "id": "K26P03",
-    "name": "Hex: Pentimento",
+    "id": "BoilOver",
     "bloodpoints": 100000,
     "shards": 2000
    },
    {
     "id": "HexRetribution",
-    "name": "Hex: Retribution",
     "bloodpoints": 100000,
     "shards": 2000
    },
    {
-    "id": "BoilOver",
-    "name": "Boil Over",
+    "id": "K26P03",
     "bloodpoints": 100000,
     "shards": 2000
    },
    {
     "id": "S25P03",
-    "name": "Self-Preservation",
     "bloodpoints": 100000,
     "shards": 2000
    }
   ],
-  "start": 1797955200,
+  "start": 1797951600,
   "end": 1798556399
  }
 }
