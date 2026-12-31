@@ -1,6 +1,10 @@
 {
- "aktualisiert": "2026-12-31T06:24:12.917Z",
+ "aktualisiert": "2026-12-31T19:52:05.003Z",
  "daten": [
+  {
+   "titel": "Patches/2027",
+   "url": "https://deadbydaylight.wiki.gg/wiki/Patches%2F2027"
+  },
   {
    "titel": "Patches/2026",
    "url": "https://deadbydaylight.wiki.gg/wiki/Patches%2F2026"
@@ -56,10 +60,6 @@
   {
    "titel": "Patch Notes 10.1.X",
    "url": "https://deadbydaylight.wiki.gg/wiki/Patch_Notes_10.1.X"
-  },
-  {
-   "titel": "Patch Notes 10.0.X",
-   "url": "https://deadbydaylight.wiki.gg/wiki/Patch_Notes_10.0.X"
   }
  ]
 }
