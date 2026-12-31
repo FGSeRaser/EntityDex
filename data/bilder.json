@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-30T19:34:39.671Z",
+ "aktualisiert": "2026-12-31T06:25:04.223Z",
  "daten": {
   "perks": {
    "Ace in the Hole": "https://deadbydaylight.wiki.gg/images/thumb/IconPerks_aceInTheHole.png/128px-IconPerks_aceInTheHole.png?528a2e",
@@ -394,7 +394,6 @@
    "The Doctor": "https://deadbydaylight.wiki.gg/images/K07_TheDoctor_Portrait.png?9b025f",
    "The Huntress": "https://deadbydaylight.wiki.gg/images/K08_TheHuntress_Portrait.png?194544",
    "The Cannibal": "https://deadbydaylight.wiki.gg/images/K09_TheCannibal_Portrait.png?2b9b38",
-   "The Nightmare": "https://deadbydaylight.wiki.gg/images/K10_TheNightmare_Portrait.png?8dfa33",
    "The Pig": "https://deadbydaylight.wiki.gg/images/K11_ThePig_Portrait.png?893de3",
    "The Clown": "https://deadbydaylight.wiki.gg/images/K12_TheClown_Portrait.png?26bd2a",
    "The Spirit": "https://deadbydaylight.wiki.gg/images/K13_TheSpirit_Portrait.png?c6efeb",
@@ -407,7 +406,6 @@
    "The Executioner": "https://deadbydaylight.wiki.gg/images/thumb/K20_TheExecutioner_Portrait.png/256px-K20_TheExecutioner_Portrait.png?286cd2",
    "The Blight": "https://deadbydaylight.wiki.gg/images/thumb/K21_TheBlight_Portrait.png/256px-K21_TheBlight_Portrait.png?bb5b92",
    "The Twins": "https://deadbydaylight.wiki.gg/images/thumb/K22_TheTwins_Portrait.png/256px-K22_TheTwins_Portrait.png?71ef1c",
-   "The Trickster": "https://deadbydaylight.wiki.gg/images/thumb/K23_TheTrickster_Portrait.png/256px-K23_TheTrickster_Portrait.png?e4204c",
    "The Nemesis": "https://deadbydaylight.wiki.gg/images/thumb/K24_TheNemesis_Portrait.png/256px-K24_TheNemesis_Portrait.png?891941",
    "The Cenobite": "https://deadbydaylight.wiki.gg/images/thumb/K25_TheCenobite_Portrait.png/256px-K25_TheCenobite_Portrait.png?6b9046",
    "The Artist": "https://deadbydaylight.wiki.gg/images/thumb/K26_TheArtist_Portrait.png/256px-K26_TheArtist_Portrait.png?594628",
@@ -421,14 +419,7 @@
    "The Good Guy": "https://deadbydaylight.wiki.gg/images/thumb/K34_TheGoodGuy_Portrait.png/256px-K34_TheGoodGuy_Portrait.png?4dc7a9",
    "The Unknown": "https://deadbydaylight.wiki.gg/images/thumb/K35_TheUnknown_Portrait.png/256px-K35_TheUnknown_Portrait.png?88bbed",
    "The Lich": "https://deadbydaylight.wiki.gg/images/thumb/K36_TheLich_Portrait.png/256px-K36_TheLich_Portrait.png?25df98",
-   "The Dark Lord": "https://deadbydaylight.wiki.gg/images/thumb/K37_TheDarkLord_Portrait.png/256px-K37_TheDarkLord_Portrait.png?d391a7",
-   "The Houndmaster": "https://deadbydaylight.wiki.gg/images/thumb/K38_TheHoundmaster_Portrait.png/256px-K38_TheHoundmaster_Portrait.png?6e438f",
-   "The Ghoul": "https://deadbydaylight.wiki.gg/images/thumb/K39_TheGhoul_Portrait.png/256px-K39_TheGhoul_Portrait.png?fbb95c",
-   "The Animatronic": "https://deadbydaylight.wiki.gg/images/thumb/K40_TheAnimatronic_Portrait.png/256px-K40_TheAnimatronic_Portrait.png?636799",
    "The Krasue": "https://deadbydaylight.wiki.gg/images/thumb/K41_TheKrasue_Portrait.png/256px-K41_TheKrasue_Portrait.png?3513ba",
-   "The First": "https://deadbydaylight.wiki.gg/images/thumb/K42_TheFirst_Portrait.png/256px-K42_TheFirst_Portrait.png?e12bf6",
-   "The Slasher": "https://deadbydaylight.wiki.gg/images/thumb/K43_TheSlasher_Portrait.png/256px-K43_TheSlasher_Portrait.png?2fe4c9",
-   "The Judgment": "https://deadbydaylight.wiki.gg/images/thumb/K44_TheJudgment_Portrait.png/256px-K44_TheJudgment_Portrait.png?a744a3",
    "The Terrifier": "https://deadbydaylight.wiki.gg/images/thumb/K45_TheTerrifier_Portrait.png/256px-K45_TheTerrifier_Portrait.png?4c56ab"
   },
   "maps": {
@@ -1056,7 +1047,6 @@
    "thedoctor": "https://deadbydaylight.wiki.gg/images/K07_TheDoctor_Portrait.png?9b025f",
    "thehuntress": "https://deadbydaylight.wiki.gg/images/K08_TheHuntress_Portrait.png?194544",
    "thecannibal": "https://deadbydaylight.wiki.gg/images/K09_TheCannibal_Portrait.png?2b9b38",
-   "thenightmare": "https://deadbydaylight.wiki.gg/images/K10_TheNightmare_Portrait.png?8dfa33",
    "thepig": "https://deadbydaylight.wiki.gg/images/K11_ThePig_Portrait.png?893de3",
    "theclown": "https://deadbydaylight.wiki.gg/images/K12_TheClown_Portrait.png?26bd2a",
    "thespirit": "https://deadbydaylight.wiki.gg/images/K13_TheSpirit_Portrait.png?c6efeb",
@@ -1069,7 +1059,6 @@
    "theexecutioner": "https://deadbydaylight.wiki.gg/images/thumb/K20_TheExecutioner_Portrait.png/256px-K20_TheExecutioner_Portrait.png?286cd2",
    "theblight": "https://deadbydaylight.wiki.gg/images/thumb/K21_TheBlight_Portrait.png/256px-K21_TheBlight_Portrait.png?bb5b92",
    "thetwins": "https://deadbydaylight.wiki.gg/images/thumb/K22_TheTwins_Portrait.png/256px-K22_TheTwins_Portrait.png?71ef1c",
-   "thetrickster": "https://deadbydaylight.wiki.gg/images/thumb/K23_TheTrickster_Portrait.png/256px-K23_TheTrickster_Portrait.png?e4204c",
    "thenemesis": "https://deadbydaylight.wiki.gg/images/thumb/K24_TheNemesis_Portrait.png/256px-K24_TheNemesis_Portrait.png?891941",
    "thecenobite": "https://deadbydaylight.wiki.gg/images/thumb/K25_TheCenobite_Portrait.png/256px-K25_TheCenobite_Portrait.png?6b9046",
    "theartist": "https://deadbydaylight.wiki.gg/images/thumb/K26_TheArtist_Portrait.png/256px-K26_TheArtist_Portrait.png?594628",
@@ -1083,14 +1072,7 @@
    "thegoodguy": "https://deadbydaylight.wiki.gg/images/thumb/K34_TheGoodGuy_Portrait.png/256px-K34_TheGoodGuy_Portrait.png?4dc7a9",
    "theunknown": "https://deadbydaylight.wiki.gg/images/thumb/K35_TheUnknown_Portrait.png/256px-K35_TheUnknown_Portrait.png?88bbed",
    "thelich": "https://deadbydaylight.wiki.gg/images/thumb/K36_TheLich_Portrait.png/256px-K36_TheLich_Portrait.png?25df98",
-   "thedarklord": "https://deadbydaylight.wiki.gg/images/thumb/K37_TheDarkLord_Portrait.png/256px-K37_TheDarkLord_Portrait.png?d391a7",
-   "thehoundmaster": "https://deadbydaylight.wiki.gg/images/thumb/K38_TheHoundmaster_Portrait.png/256px-K38_TheHoundmaster_Portrait.png?6e438f",
-   "theghoul": "https://deadbydaylight.wiki.gg/images/thumb/K39_TheGhoul_Portrait.png/256px-K39_TheGhoul_Portrait.png?fbb95c",
-   "theanimatronic": "https://deadbydaylight.wiki.gg/images/thumb/K40_TheAnimatronic_Portrait.png/256px-K40_TheAnimatronic_Portrait.png?636799",
    "thekrasue": "https://deadbydaylight.wiki.gg/images/thumb/K41_TheKrasue_Portrait.png/256px-K41_TheKrasue_Portrait.png?3513ba",
-   "thefirst": "https://deadbydaylight.wiki.gg/images/thumb/K42_TheFirst_Portrait.png/256px-K42_TheFirst_Portrait.png?e12bf6",
-   "theslasher": "https://deadbydaylight.wiki.gg/images/thumb/K43_TheSlasher_Portrait.png/256px-K43_TheSlasher_Portrait.png?2fe4c9",
-   "thejudgment": "https://deadbydaylight.wiki.gg/images/thumb/K44_TheJudgment_Portrait.png/256px-K44_TheJudgment_Portrait.png?a744a3",
    "theterrifier": "https://deadbydaylight.wiki.gg/images/thumb/K45_TheTerrifier_Portrait.png/256px-K45_TheTerrifier_Portrait.png?4c56ab"
   }
  }

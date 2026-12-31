@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-30T19:33:41.500Z",
+ "aktualisiert": "2026-12-31T06:24:08.577Z",
  "daten": [
   {
    "event": "Bloodfeast",
@@ -1134,6 +1134,24 @@
    "multiplier": 0,
    "start": 1796745600,
    "end": 1800979200
+  },
+  {
+   "event": "Bloodfeast",
+   "type": "bloodpoints",
+   "name": "BLOODFEAST!",
+   "name_is_key": 1,
+   "multiplier": 3,
+   "start": 1797955200,
+   "end": 1799164800
+  },
+  {
+   "event": "ChocolateBoxWaffle",
+   "type": "gamemode",
+   "name": null,
+   "name_is_key": 1,
+   "multiplier": 0,
+   "start": 1799769600,
+   "end": 1800374400
   }
  ]
 }

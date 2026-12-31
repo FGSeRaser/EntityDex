@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-30T19:33:44.231Z",
+ "aktualisiert": "2026-12-31T06:24:11.491Z",
  "daten": {
   "0": {
    "id": "Dwight",
@@ -1811,7 +1811,7 @@
   },
   "268435465": {
    "id": "Nightmare",
-   "name": "The Nightmare",
+   "name": null,
    "role": "killer",
    "difficulty": "intermediate",
    "gender": "male",
@@ -1821,13 +1821,13 @@
    "image": "UI/Icons/CharPortraits/England/K10_TheNightmare_Portrait.png",
    "abilities": {
     "DA_DreamSnareAbility": {
-     "chargeTime": 0.3499999940395355,
+     "chargeTime": 0.35,
      "launchSpeed": 1200,
      "range": 1800,
      "snareSpawnForwardOffset": 0,
      "groundCheckRaycastHeight": 50,
      "sleepinessAdded": 30,
-     "hinderedStrength": 0.11999999731779099,
+     "hinderedStrength": 0.12,
      "hinderedDuration": 4.5,
      "cooldown": 7
     },
@@ -1858,7 +1858,7 @@
     "GeneratorTeleportChargeTime": 2.5,
     "GeneratorTeleportSuccessCooldown": 30,
     "GeneratorTeleportCancelledCooldown": 5,
-    "GeneratorTeleportPercentCooldownReductionPerSleepingSurvivor": 0.15000000596046448,
+    "GeneratorTeleportPercentCooldownReductionPerSleepingSurvivor": 0.15,
     "DreamPalletPlacementRange": 2400,
     "DreamPalletIndicatorRange": 2400,
     "DreamPalletPlacementAngle": 40,
@@ -2635,7 +2635,7 @@
   },
   "268435478": {
    "id": "K23",
-   "name": "The Trickster",
+   "name": null,
    "role": "killer",
    "difficulty": "intermediate",
    "gender": "male",
@@ -2644,12 +2644,99 @@
    "story": "Hak Ji-woon thrived under the attention of others, energized by every eye that watched him and every tongue that spoke his name. Amidst the prestige, he had only one desire: more. Even as a child he found ways to draw crowds. Working at his family’s restaurant, he attracted business with spectacles he performed using throwing knives. Gullible tourists believed this was a traditional South Korean experience, gladly parting with their money to witness it. Ji-woon's father spent the restaurant’s earnings on dancing and vocal lessons for his son, pushing him to attain the fame he never could.<br><br>Ji-woon did not disappoint. After years showcasing his abilities to nobodies at talent shows, he hit the track to stardom. Lee Yun-jin, a producer at Mightee One Entertainment, recruited Ji-woon into her training program. He transferred to a dormitory in Seoul where, for fourteen hours a day, he was crafted into a star, taught how to move and sing, how to carry himself with the right balance of confidence and modesty.<br><br>Draining as the process was, it worked. Yun-jin selected Ji-woon to join the band NO SPIN, bringing a raw energy to their tracks. Fame was almost immediate. Ji-woon lived in a daze of interviews and adoration, and though the frenzied schedule exhausted his bandmates, he was invigorated. Each day was an affirmation that he was greater than the mediocrity society spewed out.<br><br>But over time, the champagne grew stale. When he looked at his fans, he saw their joy and envy split five ways, thinned out between each band member. The validation that had surged through him left a desperate yearning for more.<br><br>Ji-woon kept up impressions, mimicking a charm long buried under loathing. He recorded the latest NO SPIN album with his bandmates, never missing a beat. After a lengthy lunch break, he returned to the studio to discover fate had granted him a gift. The scent of burning wires was unmistakable. He rushed to the control room, finding the door blocked by fallen speakers. On the other side, his bandmates pounded on the door, their cries accompanied by the crackling of flames.<br><br>Ji-woon called to them, dashing to the speakers, grabbing one and—stopping. He froze. Each breath was a conscious, deliberate process requiring all his attention, the nearby cries hardly audible until, slowly, he backed away. And then he heard it. They were screaming his name as they burnt. Screaming for him to save them. Ji-woon! Ji-woon! Hak Ji-woon! It was the most beautiful thing he’d ever heard. When the fire crew arrived, his tears were genuine.<br><br>Ji-woon was celebrated as a tragic figure, a hero who did all he could in a futile attempt to save his friends. Yun-jin paraded him through interviews until it was time to rebrand. He was reborn as The Trickster, a solo artist who produced his own songs, sporting a soft heart beneath a wild exterior. But, away from concert set-ups and television stages, something darker grew.<br><br>He targeted those who lived alone, coming to them in the night. The first was a college music student with a captivating voice. Ji-woon woke him with a baseball bat to the skull, binding his arms and legs, gagging him with a rag duct taped into his mouth. He tortured him for hours, dissecting him alive. Yet there was something missing—a sound, a connection. He wanted to hear the victim’s wonderous voice pleading as he cut his belly open, but all he received was muffled cries through a rag.<br><br>He learned and adjusted.<br><br>Victims had to be abducted, driven to an abandoned building where he could let their voices carry unrestrained emotion. He made music from them, prodding in the right places to evoke different types of shrieks and howls. Stabbing the quadratus lumborum elicited a long, guttural wail, while slashing the carotid artery created a sound similar to a cat being strangled. There was honesty in their suffering. Ji-woon recorded each session, synthesizing and working them into his songs, hiding them behind layers of melodies.<br><br>He was elated with his work. He left hints for police, arranging a mink boa from a recent photoshoot around a victim’s slashed throat. For his next killing, he removed the teeth from a man that a boxer in one of his music videos was without. During a particularly audacious plea for attention, he killed a fan he had met during a VIP meet-up, replacing her eyes with his diamond cufflinks and writing I HAVE SEEN GOD in blood across her chest. Each scene was a dazzling spectacle.<br><br>Between music and murder, Ji-woon’s work was discussed globally. However, as violence became his preferred art style, his music career took a hit. Revenue was down and Mightee One executives pointed their fingers at him. Yun-jin, with professional fury, came to his defense, but she was outnumbered. It was decided that Ji-woon could no longer self-produce his songs.<br><br>The decision was devastating. His tracks fused genuine humanity into music, yet executives rejected anything that wasn’t generic and expected. And so be it. If they couldn’t understand his art, he would incorporate them into it until they did.<br><br>He had three months until he was to perform a private show for Mightee One’s board members; three months to plan his magnum opus. He transferred obscene amounts of money to a veterinarian in exchange for cannisters of nitrous oxide, then bribed the stage technician of Mightee One’s private theater for access to the room. His celebrity granted him a benefit of the doubt no regular person could conceive. When the show was ready, gas seeped into the room as executives and stagehands awaited Ji-woon, conveniently running behind schedule.<br><br>When he arrived, half-conscious bodies were splayed in their seats and crawling across the floor. He worked quickly, binding everyone, pausing only when he came to Yun-jin—the woman who had plucked him from a mudhole and set him on the path he deserved. She would be rewarded, granted special access to the coming display of wonder. Even under sedation, she fought, a raging storm within her, far stronger than the others. He propped her up as the lone audience member, prying her eyes open. The others, sniveling and sobbing, were brought on stage to perform their final act. With a contemptable sneer, he slapped makeup onto their faces and shone stage lights upon them. They became his instruments.<br><br>To the sound of self-produced melodies, he tortured them, gracefully dashing from one body to another, conducting an operatic crescendo from their wailings. They shouted, whimpered, screamed, cried for their loved ones, cried for their mothers. It was a magnificent outpouring of emotion, of what it meant to be human, and they did it with eyes fixed on Ji-woon.<br><br>Viscera drained from the stage until, with the toss of his throwing knife, the final human instrument fell silent and the music stopped. Covered in sweat and blood, an exhausted Ji-woon looked to Yun-jin and bowed. Curtain call. He had attained perfection. With blade in hand, he made his way to Yun-jin, prepared to tie up loose ends before the credits rolled. But as he reached her—<br><br>The Fog.<br><br>From where, he didn’t know, but it billowed around them, damp, cool... comfortable. He saw the grand stage: hospitals and temples, forests and slaughterhouses—an eternal plane adorned with rusted hooks, sustained by the million eyes that would watch him, run from him, <i>experience him</i>. All he had to do was accept, become an implement of The Fog and, most importantly, make them scream.<br><br>Encore!",
    "image": "UI/Icons/CharPortraits/Comet/K23_TheTrickster_Portrait.png",
    "abilities": {
+    "StartSuperModeSpeedCurve": [
+     {
+      "time": 0,
+      "value": 0.836,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 2
+     }
+    ],
+    "FlurryOfKnivesConeOfFireWidthCurve": [
+     {
+      "time": 0,
+      "value": 0,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     }
+    ],
+    "ThrowingKnivesGamepadLookCurve": [
+     {
+      "time": 0,
+      "value": 3.873329e-8,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 2
+     },
+     {
+      "time": 0.3,
+      "value": 0.04999995,
+      "arriveTangent": 0.33086,
+      "leaveTangent": 0.33086,
+      "interpMode": 2
+     },
+     {
+      "time": 0.9,
+      "value": 0.8,
+      "arriveTangent": 1.82336,
+      "leaveTangent": 2.9046,
+      "interpMode": 2
+     },
+     {
+      "time": 0.95,
+      "value": 1,
+      "arriveTangent": 4.249001,
+      "leaveTangent": 1.415845,
+      "interpMode": 2
+     }
+    ],
+    "FlurryOfKnivesRecoilIntensityCurve": [
+     {
+      "time": 0,
+      "value": 0,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 2
+     }
+    ],
+    "AimingKnivesGamepadLookCurve": [
+     {
+      "time": 0,
+      "value": 0,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 2
+     },
+     {
+      "time": 0.3,
+      "value": 0.04999999,
+      "arriveTangent": 0.3170571,
+      "leaveTangent": 0.3170571,
+      "interpMode": 2
+     },
+     {
+      "time": 0.9,
+      "value": 0.8,
+      "arriveTangent": 1.569491,
+      "leaveTangent": 4.037573,
+      "interpMode": 2
+     },
+     {
+      "time": 0.95,
+      "value": 1,
+      "arriveTangent": 4.313841,
+      "leaveTangent": 0,
+      "interpMode": 2
+     }
+    ],
     "K23StyleRankData": {
      "styleRankModifiers": {
       "EStyleRank::StyleRank_E": {
        "IncrementNeeded": 0,
        "DecayDelay": -1,
-       "BladeThrowRate": 0.949999988079071,
+       "BladeThrowRate": 0.95,
        "ReloadSpeedRateModifier": 0,
        "TerrorRadiusSize": 2400,
        "KillerInstinctOnRankUpDuration": 0,
@@ -2661,8 +2748,8 @@
       "EStyleRank::StyleRank_D": {
        "IncrementNeeded": 2,
        "DecayDelay": 30,
-       "BladeThrowRate": 1.0499999523162842,
-       "ReloadSpeedRateModifier": 0.05000000074505806,
+       "BladeThrowRate": 1.05,
+       "ReloadSpeedRateModifier": 0.05,
        "TerrorRadiusSize": 2400,
        "KillerInstinctOnRankUpDuration": 0,
        "KillerInstinctOnRankUpRange": 0,
@@ -2672,9 +2759,9 @@
       },
       "EStyleRank::StyleRank_C": {
        "IncrementNeeded": 2,
-       "DecayDelay": 27.350000381469727,
-       "BladeThrowRate": 1.1299999952316284,
-       "ReloadSpeedRateModifier": 0.15000000596046448,
+       "DecayDelay": 27.35,
+       "BladeThrowRate": 1.13,
+       "ReloadSpeedRateModifier": 0.15,
        "TerrorRadiusSize": 2400,
        "KillerInstinctOnRankUpDuration": 0,
        "KillerInstinctOnRankUpRange": 0,
@@ -2684,9 +2771,9 @@
       },
       "EStyleRank::StyleRank_B": {
        "IncrementNeeded": 3,
-       "DecayDelay": 23.649999618530273,
-       "BladeThrowRate": 1.159999966621399,
-       "ReloadSpeedRateModifier": 0.23000000417232513,
+       "DecayDelay": 23.65,
+       "BladeThrowRate": 1.16,
+       "ReloadSpeedRateModifier": 0.23,
        "TerrorRadiusSize": 2400,
        "KillerInstinctOnRankUpDuration": 0,
        "KillerInstinctOnRankUpRange": 0,
@@ -2697,8 +2784,8 @@
       "EStyleRank::StyleRank_A": {
        "IncrementNeeded": 3,
        "DecayDelay": 20,
-       "BladeThrowRate": 1.2000000476837158,
-       "ReloadSpeedRateModifier": 0.3799999952316284,
+       "BladeThrowRate": 1.2,
+       "ReloadSpeedRateModifier": 0.38,
        "TerrorRadiusSize": 2400,
        "KillerInstinctOnRankUpDuration": 0,
        "KillerInstinctOnRankUpRange": 0,
@@ -2709,65 +2796,141 @@
       "EStyleRank::StyleRank_S": {
        "IncrementNeeded": 3,
        "DecayDelay": 66,
-       "BladeThrowRate": 1.274999976158142,
-       "ReloadSpeedRateModifier": 0.4399999976158142,
+       "BladeThrowRate": 1.275,
+       "ReloadSpeedRateModifier": 0.44,
        "TerrorRadiusSize": 4400,
-       "KillerInstinctOnRankUpDuration": 4.400000095367432,
+       "KillerInstinctOnRankUpDuration": 4.4,
        "KillerInstinctOnRankUpRange": 4400,
        "ShouldPlayLullaby": false,
        "ShouldLacerationDecay": false,
        "CanActivateMainEvent": true
       }
      }
-    }
+    },
+    "FlurryOfKnivesThrowRateModifierByKnivesThrown": [
+     {
+      "time": 0,
+      "value": 1,
+      "arriveTangent": 0.03749999,
+      "leaveTangent": 0,
+      "interpMode": 2
+     },
+     {
+      "time": 5,
+      "value": 1.05,
+      "arriveTangent": 0.01445207,
+      "leaveTangent": 0.01445207,
+      "interpMode": 2
+     },
+     {
+      "time": 10,
+      "value": 1.1,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 2
+     }
+    ],
+    "FlurryOfKnivesMovementSpeedByKnivesThrown": [
+     {
+      "time": 0,
+      "value": 386,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 2
+     },
+     {
+      "time": 5,
+      "value": 353,
+      "arriveTangent": -16.33229,
+      "leaveTangent": -16.33229,
+      "interpMode": 2
+     },
+     {
+      "time": 10,
+      "value": 316,
+      "arriveTangent": 7.325413e-7,
+      "leaveTangent": 7.325413e-7,
+      "interpMode": 2
+     }
+    ],
+    "SuperModeCooldownSpeedCurve": [
+     {
+      "time": 0,
+      "value": 0.836,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 2
+     },
+     {
+      "time": 0.1,
+      "value": 0.6,
+      "arriveTangent": 0.1087225,
+      "leaveTangent": 0.0195978,
+      "interpMode": 2
+     },
+     {
+      "time": 0.25,
+      "value": 0.6,
+      "arriveTangent": 0.003785686,
+      "leaveTangent": -0.0182345,
+      "interpMode": 2
+     },
+     {
+      "time": 1,
+      "value": 1,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     }
+    ]
    },
    "tunables": {
     "MaxWalkSpeed": 440,
-    "CarryingCamperMaxWalkSpeedPercent": 0.800000011920929,
+    "CarryingCamperMaxWalkSpeedPercent": 0.8,
     "TerrorRadius": 2400,
-    "FlurryOfKnivesEnterDuration": 0.30000001192092896,
-    "FlurryOfKnivesExitDuration": 1.149999976158142,
-    "FlurryOfKnivesChargeTime": 0.30000001192092896,
-    "BaseTimeBetweenThrows": 0.33000001311302185,
+    "FlurryOfKnivesEnterDuration": 0.3,
+    "FlurryOfKnivesExitDuration": 1.15,
+    "FlurryOfKnivesChargeTime": 0.3,
+    "BaseTimeBetweenThrows": 0.33,
     "KnivesLaunchSpeed": 5500,
     "KniveSpawnOffset": 10,
     "KnivesSpawnForwardOffset": 48,
     "KnivesConvergenceDistance": 12800,
-    "ConsecutivesKnivesDecayTime": 0.20000000298023224,
+    "ConsecutivesKnivesDecayTime": 0.2,
     "MaxConsecutivesKnivesStacks": 30,
     "BaseMaxAmmo": 36,
-    "RotationSpeedAdjustmentTime": 0.15000000596046448,
+    "RotationSpeedAdjustmentTime": 0.15,
     "AimingStanceYawRotationScale": 1,
     "AimingStancePitchRotationScale": 1,
-    "AimingStanceGamepadYawRotationScale": 0.8999999761581421,
+    "AimingStanceGamepadYawRotationScale": 0.9,
     "AimingStanceGamepadPitchRotationScale": 0.5,
     "ThrowingYawRotationScale": 1,
     "ThrowingPitchRotationScale": 1,
-    "ThrowingGamepadYawRotationScale": 0.8999999761581421,
+    "ThrowingGamepadYawRotationScale": 0.9,
     "ThrowingGamepadPitchRotationScale": 0.5,
     "KnifeMaxRange": 12800,
     "RicochetLacerationModifier": 1,
     "KnifeAddonExplosionRadius": 100,
     "KnifeExplosionLacerationDamage": 0.5,
     "MaxLaceration": 6,
-    "LacerationRegressionInterval": 4.400000095367432,
+    "LacerationRegressionInterval": 4.4,
     "TimeBeforeLacerationRegressionStarts": 16,
     "LacerationToRemoveOnBasicAttack": 3,
     "KnifeNearEndOfGraceTimerScoreThreshold": 3,
     "LowLacerationKnifeHitScoreMaxThreshold": 1,
     "SuperModeMoveSpeed": 392,
-    "SuperModeThrowSpeedMultiplier": 1.6670000553131104,
+    "SuperModeThrowSpeedMultiplier": 1.667,
     "SuperModeMaxCharge": 8,
     "SuperModeChargePerKnifeHit": 1,
     "SuperModeActiveDuration": 10,
     "SuperModeCooldown": 4,
     "DisableFlurryOfKnivesDuringSuperModeCooldown": 1,
-    "SuperModeActivationChargeTime": 0.15000000596046448,
+    "SuperModeActivationChargeTime": 0.15,
     "SuperModeActivationTime": 0.5,
     "SuperModeDeactivationTime": 3,
     "RicochetAddonNumberOfBounces": 2,
     "SuperModeTimeToAddPerComboRank": 0.5,
-    "SuperModeDeactivationBufferTime": 0.699999988079071,
+    "SuperModeDeactivationBufferTime": 0.7,
     "StyleRankDecayDelay": 10,
     "TravelDistanceNeededForTrickshot": 50,
     "AntiCampActiveHookMainEventSuppressionRange": 2000,
@@ -3749,7 +3912,7 @@
    "abilities": null,
    "tunables": {
     "MaxWalkSpeed": 460,
-    "CarryingCamperMaxWalkSpeedPercent": 0.800000011920929,
+    "CarryingCamperMaxWalkSpeedPercent": 0.8,
     "TerrorRadius": 3200,
     "KillerTeleportPointsRestrictionRadiusToOtherPoints": 1400,
     "KillerTeleportPointsRestrictionRadiusToGenerators": 175,
@@ -3758,15 +3921,15 @@
     "KillerTeleportPointsRestrictionRadiusToVisibleHatch": 300,
     "KillerTeleportPointsRestrictionRadiusToPallets": 175,
     "KillerTeleportPointsRestrictionRadiusToExitGate": 300,
-    "KillerTeleportPointsRestrictionLingerTimeToActiveHooks": 0.20000000298023224,
+    "KillerTeleportPointsRestrictionLingerTimeToActiveHooks": 0.2,
     "MaximumNumberOfKillerTeleportPoints": 4,
     "KillerTeleportCooldownTime": 25,
     "KillerTeleportMinDistance": 300,
-    "AreaBlastBeforeShrinkTime": 0.20000000298023224,
-    "AreaBlastShrinkTime": 0.2199999988079071,
-    "AreaBlastGrowTime": 0.3799999952316284,
-    "AreaBlastBeforeGrowTime": 0.10000000149011612,
-    "AreaBlastMinScale": 0.30000001192092896,
+    "AreaBlastBeforeShrinkTime": 0.2,
+    "AreaBlastShrinkTime": 0.22,
+    "AreaBlastGrowTime": 0.38,
+    "AreaBlastBeforeGrowTime": 0.1,
+    "AreaBlastMinScale": 0.3,
     "AreaBlastMaxScale": 1.25,
     "DecoySelfDestructTime": 5,
     "TravelProjectileTimeoutTime": 5,
@@ -3776,29 +3939,29 @@
     "KillerEffectRemovalTime": 10,
     "ShootAreaBlastChargeTime": 1,
     "ShootAreaBlastCooldownTime": 6.25,
-    "ShootAreaBlastGracePercentage": 0.20000000298023224,
+    "ShootAreaBlastGracePercentage": 0.2,
     "HuskSpawningMaxChargeTime": 45,
     "HuskSpawningTime": 3,
     "HuskSpawningTimeReductionOnSurvivorAfflictedWithKillerEffect": 10,
     "HuskSpawningTimeReductionOnSurvivorInjuredWithKillerEffect": 10,
     "HuskSpawningTimeReductionOnHookedKillerTeleportPointRecycle": 10,
     "SurvivorSightDistance": 2500,
-    "SurvivorDiscerningDelay": 0.05000000074505806,
+    "SurvivorDiscerningDelay": 0.05,
     "SurvivorUndiscerningDelay": 0.75,
     "SurvivorHuskDestructionLookTime": 1.5,
     "SurvivorHuskDestructionChargeTimeNotInfected": 4,
     "SurvivorHuskDestructionLookDistance": 800,
     "SurvivorHuskDestructionInteractionDistance": 300,
-    "SurvivorHuskDestructionGracePercentage": 0.05000000074505806,
-    "SurvivorHuskDestructionSuccessPercentage": 0.9900000095367432,
+    "SurvivorHuskDestructionGracePercentage": 0.05,
+    "SurvivorHuskDestructionSuccessPercentage": 0.99,
     "SurvivorHuskDestructionFailureKillerInstinctDuration": 5,
     "KillerTeleportPointSpawnTime": 5,
     "KillerTeleportPointSurvivorOutlineDistance": 800,
-    "KillerTeleportToKillerTeleportPointWakeupTime": 1.2999999523162842,
+    "KillerTeleportToKillerTeleportPointWakeupTime": 1.3,
     "Addon16KillerTeleportPointSpawningReducationPercentage": 0.5,
-    "TeleportDuration": 0.30000001192092896,
-    "KillerTeleportPointRefundPercentageOnKillerManuallyDestruction": 0.6499999761581421,
-    "TravelProjectileBounciness": 0.12999999523162842,
+    "TeleportDuration": 0.3,
+    "KillerTeleportPointRefundPercentageOnKillerManuallyDestruction": 0.65,
+    "TravelProjectileBounciness": 0.13,
     "TravelProjectileFriction": 0.5,
     "AddedWeakenedProgressionSecondsOnAreaBlastInjury": 8,
     "KillerTeleportPointsRestrictionRadiusToFuelGenerators": 175,
@@ -3857,7 +4020,7 @@
   },
   "268435492": {
    "id": "K37",
-   "name": "The Dark Lord",
+   "name": null,
    "role": "killer",
    "difficulty": "hard",
    "gender": "male",
@@ -3870,17 +4033,53 @@
      "cooldown": 3.5
     },
     "K37WolfForm": {
-     "postFormSwitchStatusEffectDuration": 1
+     "postFormSwitchStatusEffectDuration": 1,
+     "cameraSettings": {
+      "perspectiveChangeTransitionData": {
+       "CameraDistanceFromFPVLocationToToggleFPVOnPlayer": 40
+      },
+      "cameraComponentAttachmentType": "EKillerFormCameraAttachmentTypes::SpringArm",
+      "cameraSpringArmOffset": {
+       "x": 0,
+       "y": 0,
+       "z": 25
+      }
+     }
     },
     "K37VampireForm": {
-     "postFormSwitchStatusEffectDuration": 1
+     "postFormSwitchStatusEffectDuration": 1,
+     "cameraSettings": {
+      "perspectiveChangeTransitionData": {
+       "IsAFirstPersonView": true,
+       "CameraDistanceFromFPVLocationToToggleFPVOnPlayer": 40,
+       "SocketNameOnSceneComponent": "CameraSocket",
+       "AttachmentTransformRule": "EAttachmentTransformRule::KeepRelativeTransform"
+      }
+     }
+    },
+    "K37BatForm": {
+     "killerFormMovementData": {
+      "hasCustomMaxWalkSpeed": true,
+      "formMaxWalkSpeed": 650
+     },
+     "cameraSettings": {
+      "perspectiveChangeTransitionData": {
+       "CameraDistanceFromFPVLocationToToggleFPVOnPlayer": 40
+      },
+      "cameraComponentAttachmentType": "EKillerFormCameraAttachmentTypes::SpringArm",
+      "cameraSpringArmOffset": {
+       "x": 0,
+       "y": 0,
+       "z": 100
+      }
+     }
     },
     "K37WolfAbilityData": {
-     "chargeChainedPounceDuration": 0.8999999761581421,
+     "chargeChainedPounceDuration": 0.9,
      "chainedPounceAdjustmentDuration": 0.5,
-     "scentTrailParticleCooldownReductionPercent": 0.30000001192092896,
+     "scentTrailParticleCooldownReductionPercent": 0.3,
      "scentTrailParticleCollectionHasteEffectDuration": 2.5,
-     "scentTrailParticleCollectionHasteEffectPercentIncrease": 0.04347800090909004,
+     "scentTrailParticleCollectionHasteEffectPercentIncrease": 0.043478,
      "scentParticleSpawnGenerationRate": 6,
      "maxNumSpawnableScentTrailParticlesAsWolf": 5,
      "loudNoiseKillerInstinctDuration": 2,
@@ -3891,7 +4090,7 @@
      "HittingPhaseDuration": 2.25,
      "MissPhaseDuration": 2.25,
      "ObstructPhaseDuration": 2.25,
-     "SuccessPhaseDuration": 2.700000047683716
+     "SuccessPhaseDuration": 2.7
     },
     "K37FirstChainedPounceAttackData": {
      "yawScale": 302,
@@ -3905,30 +4104,109 @@
      "yawScale": 302,
      "attackZoneScaleFactor": 1.25
     },
+    "BatAbility_TeleportDurationByPercentageMaxDistance": [
+     {
+      "time": 0,
+      "value": 1,
+      "arriveTangent": 0.008796372,
+      "leaveTangent": 0.008796372,
+      "interpMode": 2
+     },
+     {
+      "time": 1,
+      "value": 3,
+      "arriveTangent": 0.1911451,
+      "leaveTangent": 0.1911451,
+      "interpMode": 2
+     }
+    ],
     "K37BatAbilityData": {
-     "friction": 2.200000047683716,
+     "friction": 2.2,
      "teleportSpeed": 1200,
      "cooldown": 15,
      "timeRequiredToChargeToken": 20
     },
+    "K37_PowerAddon17_FlamePillarData": {
+     "flamePillarStateData": {
+      "Spawning": 1,
+      "Erupting": 0.5,
+      "Vanishing": 0.4
+     }
+    },
+    "K37_PowerAddon19_FlamePillarData": {
+     "flamePillarStateData": {
+      "Spawning": 1,
+      "Erupting": 1,
+      "Vanishing": 0.4
+     }
+    },
     "K37_VampireFlamePillarData": {
+     "flamePillarStateData": {
+      "Spawning": 0.3,
+      "Erupting": 0.4,
+      "Vanishing": 0.4
+     },
      "height": 250,
      "verticalOffset": -50
     },
     "K37_VampireAbilityData": {
-     "flamePillarAttackChargeDuration": 0.8999999761581421,
-     "castDuration": 2.3499999046325684,
+     "flamePillarAttackChargeDuration": 0.9,
+     "castDuration": 2.35,
      "cancelDuration": 1.5,
      "flamePillarsToSpawnInAttackCount": 8,
-     "homingPercentage": 0.20000000298023224,
+     "homingPercentage": 0.2,
      "flamePillarLineOfSightHeightOffset": 175,
+     "flamePillarLineOfSightTolerances": [
+      {
+       "Offset": {
+        "x": 0,
+        "y": 0
+       },
+       "TraceExtension": 0
+      },
+      {
+       "Offset": {
+        "x": -10,
+        "y": 0
+       },
+       "TraceExtension": 50
+      },
+      {
+       "Offset": {
+        "x": 10,
+        "y": 0
+       },
+       "TraceExtension": 50
+      },
+      {
+       "Offset": {
+        "x": -20,
+        "y": 0
+       },
+       "TraceExtension": 100
+      },
+      {
+       "Offset": {
+        "x": 20,
+        "y": 0
+       },
+       "TraceExtension": 100
+      },
+      {
+       "Offset": {
+        "x": 0,
+        "y": -10
+       },
+       "TraceExtension": 0
+      }
+     ],
      "flamePillarLineOfSightSphereSweepRadius": 5,
      "cooldown": 9.5
     }
    },
    "tunables": {
     "MaxWalkSpeed": 460,
-    "CarryingCamperMaxWalkSpeedPercent": 0.800000011920929,
+    "CarryingCamperMaxWalkSpeedPercent": 0.8,
     "TerrorRadius": 3200,
     "TotalAmountOfChainedPounces": 2,
     "MinRangeForTeleport": 200,
@@ -3949,7 +4227,7 @@
   },
   "268435493": {
    "id": "K38",
-   "name": "The Houndmaster",
+   "name": null,
    "role": "killer",
    "difficulty": "intermediate",
    "gender": "female",
@@ -3959,13 +4237,13 @@
    "image": "UI/Icons/CharPortraits/Gelato/K38_TheHoundmaster_Portrait.png",
    "abilities": {
     "BP_DogCompanionAbilityData": {
-     "AimPatrolChargeTime": 0.6499999761581421,
+     "AimPatrolChargeTime": 0.65,
      "AimPatrolCancelChargeTime": 1,
-     "CommandPatrolChargeGracePercentage": 0.11999999731779099,
+     "CommandPatrolChargeGracePercentage": 0.12,
      "AimPatrolActivateChargeTime": 1.5,
      "GroundTargetPlacementMaxDistance": 4000,
      "GroundTargetMinDistanceFromPlayerForDeployment": 500,
-     "GroundTargetMaximumVisibilityRangeForSurvivor": 0.0010000000474974513,
+     "GroundTargetMaximumVisibilityRangeForSurvivor": 0.001,
      "PatrolSpeed": 2250,
      "PatrolAcceleration": 550,
      "PatrolBrakeDistance": 750,
@@ -3979,9 +4257,9 @@
      "DogFollowInFrontOfKillerCenterOffset": -45,
      "LineUpDashDogSpeed": 3000,
      "LineUpDashDogAcceleration": 3000,
-     "AimDashChargeTime": 0.6499999761581421,
+     "AimDashChargeTime": 0.65,
      "AimDashCancelChargeTime": 1,
-     "CommandDashChargeGracePercentage": 0.11999999731779099,
+     "CommandDashChargeGracePercentage": 0.12,
      "AimDashActivateChargeTime": 1.5,
      "DashSpeed": 3500,
      "DashAcceleration": 3200,
@@ -3990,12 +4268,12 @@
      "DashRedirectDistance": 1500,
      "RedirectGracePeriodAfterDash": 1,
      "RedirectMaxDuration": 4,
-     "ActivateRedirectChargeTime": 0.8500000238418579
+     "ActivateRedirectChargeTime": 0.85
     }
    },
    "tunables": {
     "MaxWalkSpeed": 460,
-    "CarryingCamperMaxWalkSpeedPercent": 0.800000011920929,
+    "CarryingCamperMaxWalkSpeedPercent": 0.8,
     "TerrorRadius": 3200,
     "GroundTargetMinDistanceFromPlayer": 500,
     "GroundTargetMaxDistanceFromPlayer": 4000,
@@ -4029,7 +4307,7 @@
   },
   "268435494": {
    "id": "K39",
-   "name": "The Ghoul",
+   "name": null,
    "role": "killer",
    "difficulty": "intermediate",
    "gender": "male",
@@ -4042,37 +4320,37 @@
      "maximumTentacleSwingRange": 1400,
      "maximumTentacleSwingRelativeHeight": 800,
      "survivorDetectionSphereSize": 1,
-     "invalidSwingToSurvivorShowDelay": 0.05000000074505806,
+     "invalidSwingToSurvivorShowDelay": 0.05,
      "surfaceMinDegreesThreshold": 15,
      "surfaceMaxDegreesThreshold": 155,
      "minimumSwingDistance": 500,
      "destinationDistanceBuffer": 100,
-     "tentacleSwingChargeSpeedCurveDuration": 0.3499999940395355,
-     "tentacleSwingSecondsToCharge": 0.3499999940395355,
-     "tentacleSwingAttachingDuration": 0.20000000298023224,
+     "tentacleSwingChargeSpeedCurveDuration": 0.35,
+     "tentacleSwingSecondsToCharge": 0.35,
+     "tentacleSwingAttachingDuration": 0.2,
      "tentacleSwingRetractingDuration": 1,
      "adjustingDuration": 5,
-     "adjustingSpeedModifier": 0.800000011920929,
-     "slidingDuration": 0.800000011920929,
+     "adjustingSpeedModifier": 0.8,
+     "slidingDuration": 0.8,
      "kakuganModeWithdrawalDuration": 40,
      "basePalletTentacleVaultSpeedSeconds": 1.5,
      "powerupSwingCooldownModifier": -1.5,
-     "powerupTentacleVaultSpeedMultiplier": 0.6669999957084656,
+     "powerupTentacleVaultSpeedMultiplier": 0.667,
      "firstGrabSurvivorHinderedAmount": 0.5,
-     "firstGrabMovementSpeedMultiplier": 2.17391300201416,
+     "firstGrabMovementSpeedMultiplier": 2.173913,
      "successQuickTimeEventWithdrawalTime": 10,
      "maxDistanceToTriggerQuickTimeEvent": 350,
-     "windowVaultAngleVariability": 0.550000011920929,
+     "windowVaultAngleVariability": 0.55,
      "survivorSlowdownLingerTimeFromVault": 0.5,
-     "recentlySwingingLingerDuration": 0.44999998807907104,
-     "adjustingGracePeriodDuration": 0.18000000715255737,
+     "recentlySwingingLingerDuration": 0.45,
+     "adjustingGracePeriodDuration": 0.18,
      "cooldown": 4,
      "maxTokenCount": 2
     }
    },
    "tunables": {
     "MaxWalkSpeed": 460,
-    "CarryingCamperMaxWalkSpeedPercent": 0.800000011920929,
+    "CarryingCamperMaxWalkSpeedPercent": 0.8,
     "TerrorRadius": 4000
    },
    "item": "Item_Slasher_K39Power",
@@ -4090,7 +4368,7 @@
   },
   "268435495": {
    "id": "K40",
-   "name": "The Animatronic",
+   "name": null,
    "role": "killer",
    "difficulty": "intermediate",
    "gender": "male",
@@ -4104,11 +4382,11 @@
      "securityDoorOfficeCorridorSurvivorInteractionTime": 5,
      "securityDoorExitUndetectableLingeringDuration": 20,
      "securityDoorTeleportKillerInteractionTime": 3,
-     "batteryPowerDechargeRatePerCameraInUse": 0.05999999865889549,
-     "batteryPowerConsumptionOnSurvivorDoorTraversal": 0.11999999731779099,
+     "batteryPowerDechargeRatePerCameraInUse": 0.06,
+     "batteryPowerConsumptionOnSurvivorDoorTraversal": 0.12,
      "batteryPowerRebootDuration": 45,
      "batteryPowerChargeUponReboot": 1,
-     "securityCameraTransitioningTimeMinimum": 0.009999999776482582,
+     "securityCameraTransitioningTimeMinimum": 0.01,
      "securityCameraKillerRevealToAllTime": 10,
      "maxCameraYawDelta": 180
     },
@@ -4118,6 +4396,16 @@
      "recallInteractionDuration": 1.5,
      "killerProjectileSurvivorHitCooldown": 8,
      "killerProjectileMissCooldown": 6,
+     "eulerRotationRate": {
+      "x": 0,
+      "y": -1000,
+      "z": 0
+     },
+     "launchPositionOffset": {
+      "x": 0,
+      "y": 98,
+      "z": 0
+     },
      "launchSpeed": 3000,
      "launchGravity": 7,
      "launchAddedPitch": 10,
@@ -4126,7 +4414,7 @@
    },
    "tunables": {
     "MaxWalkSpeed": 440,
-    "CarryingCamperMaxWalkSpeedPercent": 0.800000011920929,
+    "CarryingCamperMaxWalkSpeedPercent": 0.8,
     "TerrorRadius": 2400,
     "DistanceThresholdForGeneratorNearSecurityDoors": 1600,
     "K40P02MaxTriggerDistance": 6400
@@ -4157,48 +4445,48 @@
    "abilities": {
     "K41_SwapBodyInteractions": {
      "InitialCooldown": 5,
-     "HeadToFullBody_TransitionDuration": 2.200000047683716,
+     "HeadToFullBody_TransitionDuration": 2.2,
      "HeadToFullBody_CameraTransitionTime": 0.5,
      "HeadToFullBody_CooldownAfterTransition": 3.5,
-     "FullBodyToHead_TransitionDuration": 1.2000000476837158,
+     "FullBodyToHead_TransitionDuration": 1.2,
      "FullBodyToHead_CameraTransitionTime": 1,
      "FullBodyToHead_CooldownAfterTransition": 3.5
     },
     "K41_GutsAttackTunables": {
      "Camera_MinPitchValue": -10,
      "Camera_MaxPitchValue": 20,
-     "Camera_PitchScaleMultiplier": 0.20000000298023224,
+     "Camera_PitchScaleMultiplier": 0.2,
      "Camera_PitchScaleAdjustmentTime": 0,
      "NearMissCollisionLengthScaleMultiplier": 2,
      "NearMissCollisionWidthScaleMultiplier": 4,
      "FallingDecelerationFactor": 1500,
-     "HittingSubstate_TimeBeforeObstructionsAreChecked": 0.3499999940395355,
-     "HittingSubstate_ContinuousFallingTimeToTriggerMissState": 0.20000000298023224,
-     "HittingSubstate_Duration": 0.699999988079071,
+     "HittingSubstate_TimeBeforeObstructionsAreChecked": 0.35,
+     "HittingSubstate_ContinuousFallingTimeToTriggerMissState": 0.2,
+     "HittingSubstate_Duration": 0.7,
      "HittingSubstate_YawInputLimit": 220,
      "HittingSubstate_ObstructionAngle": 89,
      "MissSubstate_Duration": 3,
-     "MissSubstate_ForcedForwardInput_DurationPercentage": 0.15000000596046448,
+     "MissSubstate_ForcedForwardInput_DurationPercentage": 0.15,
      "ObstructSubstate_Duration": 3,
-     "OpenSubstate_Duration": 0.30000001192092896,
-     "SuccessSubstate_Duration": 3.200000047683716
+     "OpenSubstate_Duration": 0.3,
+     "SuccessSubstate_Duration": 3.2
     },
     "DB_K41_HeadModeAbility": {
      "HeadMode_StunDurationPercentageValueChange": 0.25,
      "FastTravel_MaximumNumberOfCharges": 12,
      "FastTravel_PauseBeforeChargeActivates": 2,
-     "FastTravel_ChargeRate": 0.4000000059604645,
+     "FastTravel_ChargeRate": 0.4,
      "FastTravel_DischargeRate": 1,
-     "FastTravel_VignetteIntensity": 0.3199999928474426,
-     "FastTravel_NonDistortedAreaIntensity": 0.3799999952316284,
+     "FastTravel_VignetteIntensity": 0.32,
+     "FastTravel_NonDistortedAreaIntensity": 0.38,
      "FastTravel_Interaction_MinChargePercentage": 0.25,
      "FastTravel_Interaction_SpeedCurveApplicationTime": 2,
      "FastTravel_CameraPerspectiveChangeTransitionTime": 0.5,
-     "FastTravel_Interaction_ExitTime": 1.350000023841858,
+     "FastTravel_Interaction_ExitTime": 1.35,
      "FastTravel_Interaction_MinimumTimeBeforeExitingInteraction": 1,
      "HeadlongFlight_Interaction_DisableCollisionWithSurvivors": 0,
-     "Vault_Pallet_Duration": 1.899999976158142,
-     "Vault_Window_Duration": 1.6699999570846558
+     "Vault_Pallet_Duration": 1.9,
+     "Vault_Window_Duration": 1.67
     },
     "K41_CurseAbilityTunables": {
      "Curse_MaximumValue": 100,
@@ -4206,12 +4494,12 @@
      "CurseIncrease_GutsAttack": 34,
      "CurseIncrease_MainProjectileHit": 100,
      "CurseIncrease_SecondaryProjectileHit": 100,
-     "CurseState_Damned_Passive_IncreaseMultiplier": 1.6649999618530273,
+     "CurseState_Damned_Passive_IncreaseMultiplier": 1.665,
      "Mushroom_InitialNumberOfMushroom": 5,
      "Mushroom_MaximumNumberOfMushrooms": 6,
      "Mushroom_EatInteraction_ChargeDuration": 3,
-     "Mushroom_EatInteraction_KillerInstinctLifetime": 0.0010000000474974513,
-     "Mushroom_EatInteraction_KillerInstinctMaxDistance": 0.0010000000474974513,
+     "Mushroom_EatInteraction_KillerInstinctLifetime": 0.001,
+     "Mushroom_EatInteraction_KillerInstinctMaxDistance": 0.001,
      "Mushroom_Curse_CurseReductionAmount": 0,
      "Mushroom_SpeedCurve_AfterEatingMushroomDuration": 0.5,
      "Mushroom_SpawnDuration": 5,
@@ -4230,7 +4518,7 @@
    },
    "tunables": {
     "MaxWalkSpeed": 460,
-    "CarryingCamperMaxWalkSpeedPercent": 0.800000011920929,
+    "CarryingCamperMaxWalkSpeedPercent": 0.8,
     "TerrorRadius": 3200,
     "HeadMode_MaxPitchValue": 45,
     "HeadMode_MaxWalkSpeed": 480,
@@ -4253,7 +4541,7 @@
   },
   "268435497": {
    "id": "K42",
-   "name": "The First",
+   "name": null,
    "role": "killer",
    "difficulty": "intermediate",
    "gender": "male",
@@ -4263,7 +4551,7 @@
    "image": "UI/Icons/CharPortraits/Poutine/T_UI_K42_TheFirst_Portrait.png",
    "abilities": {
     "DA_K42GroundAttackChargeBlastData": {
-     "delayTime": 0.44999998807907104,
+     "delayTime": 0.45,
      "curseAmount": 2,
      "blastTime": 0.25,
      "vanishTime": 1,
@@ -4271,19 +4559,19 @@
      "collisionHeightThreshold": 250
     },
     "K42Addon19FocusedAttackBlastData_Doom": {
-     "delayTime": 0.6000000238418579,
-     "blastRadius": 87.5999984741211,
-     "blastTime": 0.30000001192092896,
+     "delayTime": 0.6,
+     "blastRadius": 87.6,
+     "blastTime": 0.3,
      "vanishTime": 1,
      "blastHeight": 500,
      "anticampDelay": 6,
      "collisionHeightThreshold": 250
     },
     "K42Addon19FocusedAttackBlastData": {
-     "delayTime": 0.6000000238418579,
-     "blastRadius": 87.5999984741211,
+     "delayTime": 0.6,
+     "blastRadius": 87.6,
      "curseAmount": 1,
-     "blastTime": 0.30000001192092896,
+     "blastTime": 0.3,
      "vanishTime": 1,
      "blastHeight": 500,
      "anticampDelay": 6,
@@ -4306,27 +4594,30 @@
     "DA_K42UndergroundAbilityData": {
      "undergroundTransitionDuration": 1.5,
      "undergroundMovementSpeedOverride": 800,
-     "undergroundMovementSpeedCurveDuration": 0.3199999928474426,
-     "groundAttackTimeToReachMaxRadius": 1.649999976158142,
+     "undergroundMovementSpeedCurveDuration": 0.32,
+     "groundAttackTimeToReachMaxRadius": 1.65,
      "exitGroundSpeedCurveDuration": 2.5,
      "exitGroundHasteDuration": 0,
      "exitGroundCooldownDuration": 1,
-     "survivorWarningRadiusVisibilityDelay": 0.44999998807907104,
-     "cooldown": 35
+     "survivorWarningRadiusVisibilityDelay": 0.45,
+     "cooldown": 35,
+     "cooldownStateTag": {
+      "TagName": "State.K42.IsGroundAttackInCooldown"
+     }
     },
     "K42FocusedAttackData": {
      "anticampHookRadius": 800,
      "anticampRecentlyHookedSurvivorRadius": 600,
      "rechargeTime": 3,
-     "activateTime": 0.6000000238418579,
-     "chargeTime": 0.4000000059604645,
+     "activateTime": 0.6,
+     "chargeTime": 0.4,
      "chargeHeldSpeed": 0,
      "castCooldownTime": 3,
      "cancelCooldownTime": 1.5,
      "indicatorVisualRadiusMultiplier": 1.25
     },
     "DA_K42GroundAttackChargeBlastData_Doom": {
-     "delayTime": 0.44999998807907104,
+     "delayTime": 0.45,
      "curseAmount": 2,
      "blastTime": 0.25,
      "vanishTime": 1,
@@ -4334,19 +4625,19 @@
      "collisionHeightThreshold": 250
     },
     "K42FocusedAttackBlastData_Doom": {
-     "delayTime": 0.6000000238418579,
+     "delayTime": 0.6,
      "blastRadius": 146,
-     "blastTime": 0.30000001192092896,
+     "blastTime": 0.3,
      "vanishTime": 1,
      "blastHeight": 500,
      "anticampDelay": 6,
      "collisionHeightThreshold": 250
     },
     "K42FocusedAttackBlastData": {
-     "delayTime": 0.6000000238418579,
+     "delayTime": 0.6,
      "blastRadius": 146,
      "curseAmount": 1,
-     "blastTime": 0.30000001192092896,
+     "blastTime": 0.3,
      "vanishTime": 1,
      "blastHeight": 500,
      "anticampDelay": 6,
@@ -4355,7 +4646,7 @@
    },
    "tunables": {
     "MaxWalkSpeed": 440,
-    "CarryingCamperMaxWalkSpeedPercent": 0.800000011920929,
+    "CarryingCamperMaxWalkSpeedPercent": 0.8,
     "TerrorRadius": 3200
    },
    "item": "Item_Slasher_K42Power",
@@ -4373,7 +4664,7 @@
   },
   "268435498": {
    "id": "K43",
-   "name": "The Slasher",
+   "name": null,
    "role": "killer",
    "difficulty": "intermediate",
    "gender": "male",
@@ -4387,7 +4678,7 @@
      "Survivor_Dissolve_Time": 0.5,
      "BlindnessImmunityLingerTime": 1.5,
      "SurvivorSensing_Distance": 1600,
-     "TeleportationStart_InteractionDuration": 0.15000000596046448,
+     "TeleportationStart_InteractionDuration": 0.15,
      "TeleportationStart_SpeedCurve_ApplicationTime": 0.5,
      "TeleportationEnd_PreventTeleportEndDuration": 2,
      "DramaticEntrance_SurvivorEffects_Distance": 1600,
@@ -4403,19 +4694,19 @@
      "DramaticEntrance_Pallet_BlockDuration": 4,
      "DramaticEntrance_Window_BlockDuration": 4,
      "DramaticEntrance_TeleportCooldown": 12,
-     "DramaticEntrance_HasteEffect_PercentageSpeedIncrease": 0.0454539991915226,
+     "DramaticEntrance_HasteEffect_PercentageSpeedIncrease": 0.045454,
      "DramaticEntrance_HasteEffect_Lifetime": 25,
      "DramaticEntrance_UndetectableEffect_Lifetime": 2,
-     "DramaticEntrance_TargetSelection_DelayBetweenSwap": 0.2800000011920929,
-     "DramaticEntrance_SwapTargetInteraction_DelayAfterSwap": 0.2800000011920929,
+     "DramaticEntrance_TargetSelection_DelayBetweenSwap": 0.28,
+     "DramaticEntrance_SwapTargetInteraction_DelayAfterSwap": 0.28,
      "DramaticEntrance_DamageSurvivorScoreEventDuration": 15,
-     "DramaticEntrance_HinderingDuration": 0.0010000000474974513,
-     "DramaticEntrance_HinderingPercent": 0.05000000074505806,
-     "DramticEntrance_PlayerCollisionDisabledLingerTime": 0.3499999940395355,
+     "DramaticEntrance_HinderingDuration": 0.001,
+     "DramaticEntrance_HinderingPercent": 0.05,
+     "DramticEntrance_PlayerCollisionDisabledLingerTime": 0.35,
      "SurvivorFootsteps_MinDistanceBetweenFootsteps": 110,
      "SurvivorFootsteps_LingerTime": 1.5,
      "SurvivorFootsteps_Lifetime": 2.5,
-     "HuskAttack_InitialCooldown": 0.3499999940395355,
+     "HuskAttack_InitialCooldown": 0.35,
      "HuskAttackSurvivorSensing_XYDistance": 100,
      "HuskAttackSurvivorSensing_ZDistance": 100,
      "HuskAttackCollisionDisable_Duration": 3,
@@ -4425,6 +4716,98 @@
      "AntiCamp_HookedSurvivorDetectionVerticalRange": 400,
      "AntiCamp_LingeringDuration": 3
     },
+    "DA_K43ProjectileAbilityData": {
+     "collisionDetectorRadius": 3,
+     "launchPositionOffset": {
+      "x": -5,
+      "y": 80,
+      "z": 0
+     },
+     "throwProjectileWindUpDuration": 0.9,
+     "launchSpeed": 4200,
+     "launchGravity": 1.65,
+     "launchAddedPitch": 2.25,
+     "throwProjectileCooldownDuration": 2.5,
+     "maxTokenCount": 3
+    },
+    "SpawnerPenaltyDistanceBetweenProjectileContainers": [
+     {
+      "time": 1500,
+      "value": 2000,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 1514.5,
+      "value": 0.00006898197,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     }
+    ],
+    "Qui_Level_01_SpawnerScoreDistanceToHook": [
+     {
+      "time": 1000,
+      "value": 0,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 1500,
+      "value": 1500,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 2500,
+      "value": 3000,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     }
+    ],
+    "SpawnerScoreDistanceToHook": [
+     {
+      "time": 1000,
+      "value": 0,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 1500,
+      "value": 1500,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 2500,
+      "value": 3000,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     }
+    ],
+    "Qui_Level_01_SpawnerPenaltyDistanceBetweenProjectileContainers": [
+     {
+      "time": 1500,
+      "value": 2000,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 1550,
+      "value": 0,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     }
+    ],
     "DT_K43_ProjectileAbility_TunableValue": {
      "Projectile_NearMissRadius": 100,
      "ReloadInteraction_ReloadTime": 1,
@@ -4435,7 +4818,7 @@
      "ProjectileContainer_AuraReadingDistance": 2600,
      "ProjectileContainer_MinHorizontalDistance": 1500,
      "ProjectileContainer_MinVerticalDistance": 300,
-     "ProjectilePush_PushDuration": 0.3499999940395355,
+     "ProjectilePush_PushDuration": 0.35,
      "ProjectilePush_MinimumPushDistance": 20,
      "ProjectilePush_PushSpeed": 2000,
      "ProjectilePush_AccelerationMultiplier": 15,
@@ -4445,12 +4828,12 @@
      "Pin_UnpinSelfTime_DeathHook": 15,
      "RemoveImpaledEffect_Duration": 5,
      "ImpaledMiniMoriState_Duration": 15,
-     "Impaled_Hindered_Percentage": 0.10000000149011612
+     "Impaled_Hindered_Percentage": 0.1
     }
    },
    "tunables": {
     "MaxWalkSpeed": 440,
-    "CarryingCamperMaxWalkSpeedPercent": 0.800000011920929,
+    "CarryingCamperMaxWalkSpeedPercent": 0.8,
     "TerrorRadius": 3200,
     "ProceduralLevel_UnusedPalletSpawns_MinHorizontalDistance": 800,
     "ProceduralLevel_UnusedPalletSpawns_MinVerticalDistance": 300
@@ -4470,7 +4853,7 @@
   },
   "268435499": {
    "id": "K44",
-   "name": "The Judgment",
+   "name": null,
    "role": "killer",
    "difficulty": "veryhard",
    "gender": "nothuman",
@@ -4478,10 +4861,396 @@
    "bio": "The Judgment enforces the will of The Creators with Its Divine Light.<br><br>Its personal perks, <b>Celestial Witness</b>, <b>Hex: Under Your Thumb</b>, and <b>Lay Waste</b>, allow It to track the Obsession, limit and surveil Survivors with Haste, and increase generator regression.",
    "story": "<i>Recovered Fragments from the Arbiters’ Book of Letters:</i><br><br>“Would you be counted among the heretics cleansed from this world? Or do you aspire to prove yourself to Judgment time and again, as we have proved ourselves? Then heed well these words, for their collective wisdom have saved us and, we pray, will save us still each time It returns.” <b>(I Barbarians, ch. 3)</b><br><br>“Some of you ask, ‘What was life before Judgment?’ Those old enough to remember dare not tell, but know that the world called Terra Primus was rife with sin and heresy. The faithless built great and terrible monuments to themselves, cities reaching into the sky, ships that pierced the heavens, and unholy machines that reached across worlds. The rulers of Terra Primus elevated themselves as gods, and in their wisdom, the Celestials sent Judgment so that we may see the error of our ways and suffer for it.” <b>(Truths Revealed, ch. 5)</b><br><br>“Do not seek to return to the old ways, for the towers and technologies of Terra Primus were heresy.” <b>(Laws from Beyond, ch. 15)</b><br><br>“Remember the settlement of Dend. Remember Lucia the Mother, who offered up her babe to Judgment and declared “great Celestial, bear witness to my devotion!” and plunged the knife into her only child. Judgment brought its light upon the people of Dend regardless, as punishment for sacrificing the innocent.” <b>(I Barbarians, ch. 11)</b><br><br>“Build only that which allows you to live. Sow only that which is needed to eat. To do more than this is heresy and must be punished.” <b>(Laws from Beyond, ch. 1)</b><br><br>“Remember that even the one who built the first shrine to Judgment was burned in Its light. Of all in the encampment, the only one spared was Koenrad the Pious, who pierced his hands upon the shrine.” <b>(I Barbarians, ch. 12)</b><br><br>“To worship is to suffer. Do not forget your worship but refrain from overindulging. The extent to which you must suffer is for you to discover. Anything more or less is heresy and must be punished.” <b>(Laws from Beyond, ch. 2)</b><br><br>“Some of you ask of the Celestials, saying ‘What is their nature? What is the order of their echelon?’ Know that their nature is unknowable, that their order is the ultimate order. Know that Judgment is the favorite of the echelon, that It represents all that is right and just across all time and all worlds.” <b>(Truths Revealed, ch. 2)</b><br><br>“Do not seek answers outside of Judgment, for any deviation from the will of the Gods is heresy and must be punished.” <b>(Laws from Beyond, ch. 5)</b><br><br>“Remember Gerhardt the Blind, who tore out his own eyes as testament to the trust he placed in Judgment. Gerhardt proved himself worthy and his death from old age was a gift from Judgment. But remember also those who followed in his example and tore out their own eyes. They were burned in Judgment’s light, as punishment for their bare-faced imitation.” <b>(II Barbarians, ch. 7)</b><br><br>“Fear is faith. Fear is love for Judgment. To live a life without fear is heresy, and must be punished.” <b>(Laws from Beyond, ch. 5)</b><br><br>“Some of you ask, ‘Why does Stardotter the Deceiver prosper? She builds beyond what is needed and stores food and wealth. She does not worship, she seeks answers in the stars. Why do her repeated heresies go unpunished while we starve and strive to see our siblings, spouses, and children burn in Judgment’s light?’ Know that Stardotter the Deceiver lives so that we may punish her, and all who follow her. This is the greatest test of our worthiness, and Judgment permits us to live so that we may triumph over her.” <b>(Truths Revealed, ch. 3)</b><br><br>“Look to your neighbors, and see that they are righteous in word and action. Granting mercy to heretics is itself heresy, and must be punished.” <b>(Laws from Beyond, ch. 8)</b><br><br>“Remember Ragnar the Traitor. Once a proud hunter of heretics, she abandoned The Arbiters and sought protection under the shadow of Stardotter the Deceiver. Protection she did not find, for when Judgment returned the following year, Ragnar was destroyed in Its light.” <b>(III Barbarians, ch. 6)</b><br><br>“Turn your ears away from those who followed the Deceiver. Ignore tales of black fog or dark shadows. Punish those who would talk of the Deceiver triumphing over Judgment. Engaging with the enemy’s lies is heresy and must be punished.” <b>(Laws from Beyond, ch. 3)</b><br><br>“Let these be the last words of The Arbiters. Judgment has not returned in twelve winters, not since It destroyed Stardotter the Deceiver. But even though our God is gone, and the heretics who call themselves Auroran have brought us low, we will never waver in our devotion. Judgment will surely return, and we will be remembered as the ones who remained faithful. It is our grim responsibility, for our children, and for our children’s children, to fight against heresy and create a new world in Judgment’s image.” <b>(Final Testament, ch. 11)</b>",
    "image": "UI/Icons/CharPortraits/Udon/T_UI_K44_TheJudgment_Portrait.png",
-   "abilities": null,
+   "abilities": {
+    "DA_K044ProjectileAbilityData": {
+     "NotSpawned": {
+      "BaseDuration": 5,
+      "SpeedCurve": [],
+      "NormalizeSpeedCurveOverDuration": false,
+      "ObstructionSpeedModifier": 0.5,
+      "HasHomingAimingControl": false,
+      "HomingTurnRateDegreesPerSecond": 2000,
+      "HomingAimingOvershoot": 500,
+      "IsHitboxActiveInState": false
+     },
+     "BuildUp": {
+      "BaseDuration": 0.8,
+      "SpeedCurve": [
+       {
+        "time": 0,
+        "value": 0,
+        "arriveTangent": 0,
+        "leaveTangent": 0,
+        "interpMode": 0
+       }
+      ],
+      "NormalizeSpeedCurveOverDuration": false,
+      "ObstructionSpeedModifier": 0.7,
+      "HasHomingAimingControl": false,
+      "HomingTurnRateDegreesPerSecond": 2000,
+      "HomingAimingOvershoot": 500,
+      "IsHitboxActiveInState": false
+     },
+     "Controlled": {
+      "BaseDuration": 3,
+      "SpeedCurve": [
+       {
+        "time": 0.001708806,
+        "value": 36.70911,
+        "arriveTangent": 0,
+        "leaveTangent": 0,
+        "interpMode": 2
+       },
+       {
+        "time": 0.5,
+        "value": 800,
+        "arriveTangent": 38.5198,
+        "leaveTangent": 39.39476,
+        "interpMode": 2
+       }
+      ],
+      "NormalizeSpeedCurveOverDuration": false,
+      "ObstructionSpeedModifier": 0.7,
+      "HasHomingAimingControl": true,
+      "HomingTurnRateDegreesPerSecond": 2000,
+      "HomingAimingOvershoot": 500,
+      "IsHitboxActiveInState": false
+     },
+     "FlingDelay": {
+      "BaseDuration": 0.15,
+      "SpeedCurve": [],
+      "NormalizeSpeedCurveOverDuration": true,
+      "ObstructionSpeedModifier": 1,
+      "HasHomingAimingControl": false,
+      "HomingTurnRateDegreesPerSecond": 2000,
+      "HomingAimingOvershoot": 500,
+      "IsHitboxActiveInState": false
+     },
+     "FlingUptime": {
+      "BaseDuration": 1,
+      "SpeedCurve": [],
+      "NormalizeSpeedCurveOverDuration": false,
+      "ObstructionSpeedModifier": 1,
+      "HasHomingAimingControl": false,
+      "HomingTurnRateDegreesPerSecond": 2000,
+      "HomingAimingOvershoot": 500,
+      "IsHitboxActiveInState": true
+     },
+     "TearDown": {
+      "BaseDuration": 1,
+      "SpeedCurve": [
+       {
+        "time": 0,
+        "value": 500,
+        "arriveTangent": -2770.423,
+        "leaveTangent": -2770.424,
+        "interpMode": 2
+       },
+       {
+        "time": 0.5013084,
+        "value": 106.3949,
+        "arriveTangent": 0,
+        "leaveTangent": 0,
+        "interpMode": 0
+       }
+      ],
+      "NormalizeSpeedCurveOverDuration": false,
+      "ObstructionSpeedModifier": 1,
+      "HasHomingAimingControl": false,
+      "HomingTurnRateDegreesPerSecond": 2000,
+      "HomingAimingOvershoot": 500,
+      "IsHitboxActiveInState": false
+     },
+     "TimeOut": {
+      "BaseDuration": 1,
+      "SpeedCurve": [],
+      "NormalizeSpeedCurveOverDuration": false,
+      "ObstructionSpeedModifier": 1,
+      "HasHomingAimingControl": false,
+      "HomingTurnRateDegreesPerSecond": 2000,
+      "HomingAimingOvershoot": 500,
+      "IsHitboxActiveInState": false
+     },
+     "BounceDelay": {
+      "BaseDuration": 0.4,
+      "SpeedCurve": [],
+      "NormalizeSpeedCurveOverDuration": true,
+      "ObstructionSpeedModifier": 1,
+      "HasHomingAimingControl": false,
+      "HomingTurnRateDegreesPerSecond": 2000,
+      "HomingAimingOvershoot": 500,
+      "IsHitboxActiveInState": false
+     },
+     "empoweredDuration": 60,
+     "maxStepUpHeight": 50,
+     "survivorProjectileAuraRange": 4800,
+     "minimumProjectileRangeFromKiller": 1000,
+     "bounceGracePeriod": 0.55,
+     "bounceGraceDistance": 40,
+     "projectileTimeOutDuration": 3,
+     "playerDetectorRadius": 60,
+     "playerDetectorHeight": 1600,
+     "playerDetectorOffset": {
+      "x": 0,
+      "y": 0,
+      "z": 800
+     },
+     "bounceGracePeriodDuration": 1,
+     "launchPositionOffset": {
+      "x": 0,
+      "y": 160,
+      "z": 25
+     },
+     "throwProjectileWindUpDuration": 5,
+     "throwProjectileChargeDuration": 1,
+     "launchSpeed": 69,
+     "launchGravity": 0,
+     "throwProjectileCooldownDuration": 1,
+     "cooldown": 6,
+     "startTokenCount": 3,
+     "maxTokenCount": 3,
+     "timeRequiredToChargeToken": 0.01
+    },
+    "DA_K044EmpoweredWidget": {
+     "icons": {
+      "PowerWidgetData.DefaultIcon": {
+       "assetPath": {
+        "packageName": "/Game/UI/UMGAssets/Icons/Powers/Udon/T_UI_iconPowers_EmpoweredTimer",
+        "assetName": "T_UI_iconPowers_EmpoweredTimer"
+       },
+       "subPathString": null
+      }
+     },
+     "presentationId": {
+      "TagName": "PowerWidgetId.K044.Empowered"
+     }
+    },
+    "Curve_K044HazardActivationDelayTimeFactor": [
+     {
+      "time": 0,
+      "value": 1,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 70,
+      "value": 0.5,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     }
+    ],
+    "Curve_K044HazardActivationDelaySurvivorFactor": [
+     {
+      "time": 1,
+      "value": 1,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 2,
+      "value": 0.5,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 3,
+      "value": 0.333,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     }
+    ],
+    "Curve_K044KillerEmpoweredActivationMovementSpeed": [
+     {
+      "time": 0,
+      "value": 0.5,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 2
+     },
+     {
+      "time": 1.5,
+      "value": 1,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 2
+     }
+    ],
+    "DA_K044ExileAbilityData": {
+     "minTeleportDistanceFromShrine": 400,
+     "saverSaveeAuraRevealDuration": 10,
+     "unexiledRevealKillerAuraDuration": 10,
+     "unexiledRevealKillerAuraInRange": 3200,
+     "unexiledProtectionStatusEffectBonusDurationPerCrystalCollected": 0.5,
+     "repentAtShrineInteractionChargeTime": 5,
+     "hazardHitboxCapsuleRadius": 75,
+     "maxHazardsCount": 10,
+     "hazardTypesData": [
+      {
+       "HazardLocationStrategy": {
+        "frontBackOffsetFromSurvivor": 75,
+        "sideOffsetFromSurvivor": 50,
+        "minDistanceFromOtherHazards": 400,
+        "maxTries": 3
+       },
+       "BaseProbability": 75,
+       "MaxProbability": 50,
+       "ResetProbabilityWhenHit": true,
+       "ProbabilityAdditionWhenMissed": 30
+      },
+      {
+       "HazardLocationStrategy": {
+        "minDistanceFromSurvivor": 75,
+        "maxDistanceFromSurvivor": 50,
+        "sideOffsetFromSurvivor": 30,
+        "minDistanceFromOtherHazards": 400
+       },
+       "BaseProbability": 0.5,
+       "MaxProbability": null,
+       "ResetProbabilityWhenHit": false,
+       "ProbabilityAdditionWhenMissed": null
+      },
+      {
+       "HazardLocationStrategy": {
+        "minDistanceFromSurvivor": 75,
+        "maxDistanceFromSurvivor": 50,
+        "minDistanceFromOtherHazards": 400
+       },
+       "BaseProbability": 400,
+       "MaxProbability": null,
+       "ResetProbabilityWhenHit": false,
+       "ProbabilityAdditionWhenMissed": null
+      }
+     ],
+     "hazardActivatingDuration": 1.2,
+     "hazardActiveDuration": 1,
+     "hookTimerReductionPerHazardHit": 3,
+     "immuneToHazardAfterHitStatusEffectDuration": 0.5,
+     "artifactBeamDetectionSphereRadius": 40,
+     "crystalTaggableRange": 1240,
+     "crystalActiveDuration": 10,
+     "crystalTaggedDuration": 2,
+     "artifactMaxEnergyCharge": 99999,
+     "artifactBeamConeAngle": 10,
+     "artifactBeamConeLength": 1100
+    },
+    "Curve_K044SpawnerScoreFromDistanceToGenerator": [
+     {
+      "time": 0,
+      "value": 3200,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 1600,
+      "value": 1600,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 2400,
+      "value": 0,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 3200,
+      "value": -3200,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 100000,
+      "value": -100000,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     }
+    ],
+    "Curve_K044SpawnerHarshPenaltyFromDistanceToOtherShrine": [
+     {
+      "time": 0,
+      "value": 3200,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 1200,
+      "value": 3200,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 1600,
+      "value": 0,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     }
+    ],
+    "Curve_K044ShrineSpawnCount": [
+     {
+      "time": 0,
+      "value": 7,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     }
+    ],
+    "Curve_K044SpawnerPenaltyFromDistanceToOtherShrine": [
+     {
+      "time": 0,
+      "value": 3200,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 400,
+      "value": 3200,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 800,
+      "value": 1600,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     },
+     {
+      "time": 1600,
+      "value": 0,
+      "arriveTangent": 0,
+      "leaveTangent": 0,
+      "interpMode": 0
+     }
+    ],
+    "DA_K044SinAbilityData": {
+     "needToCrouchWithinDistanceFromKiller": 1000,
+     "needToGestureWithinDistanceFromKiller": 1000,
+     "timeInExileAreaToGainSin": 45,
+     "sinDecayDuration": 30,
+     "killerInstinctEffectDurationWhenOtherSurvivorBanished": 3,
+     "blockExitGateDuration": 8,
+     "maxKillerDistanceWhenBlockingExitGate": 3200,
+     "goodSkillCheckPenalty": 0.03
+    }
+   },
    "tunables": {
     "MaxWalkSpeed": 440,
-    "CarryingCamperMaxWalkSpeedPercent": 0.800000011920929,
+    "CarryingCamperMaxWalkSpeedPercent": 0.8,
     "TerrorRadius": 3200,
     "FarHitDistance": 1600,
     "DistanceThresholdForGeneratorNearShrines": 1600,
@@ -4493,20 +5262,20 @@
     "ProjectileCooldownDuration": 6,
     "EmpoweredDuration": 60,
     "ProjectileNotSpawnedDuration": 5,
-    "ProjectileBuildUpDuration": 0.800000011920929,
+    "ProjectileBuildUpDuration": 0.8,
     "ProjectileControlledDuration": 3,
-    "ProjectileFlingDelayDuration": 0.15000000596046448,
+    "ProjectileFlingDelayDuration": 0.15,
     "ProjectileFlingUptimeDuration": 1,
     "ProjectileTearDownDuration": 1,
     "ProjectileTimeOutDuration": 1,
-    "ProjectileBounceDelayDuration": 0.4000000059604645,
-    "EmpoweredHasAimingControlDuringFlingDuration": 0.6000000238418579,
+    "ProjectileBounceDelayDuration": 0.4,
+    "EmpoweredHasAimingControlDuringFlingDuration": 0.6,
     "ProjectileWarningMaxDistance": 40000,
     "ProjectileWarningAngle": 45,
     "ProjectileWarningEffectDuration": 2,
-    "HazardAtSurvivor_Probability": 0.15000000596046448,
+    "HazardAtSurvivor_Probability": 0.15,
     "HazardAtSurvivor_MaxProbability": 0.5,
-    "HazardAtSurvivor_ProbabilityAdditionWhenMissed": 0.05000000074505806,
+    "HazardAtSurvivor_ProbabilityAdditionWhenMissed": 0.05,
     "HazardAtSurvivor_FrontBackOffsetFromSurvivor": 75,
     "HazardAtSurvivor_SideOffsetFromSurvivor": 50,
     "HazardAtSurvivor_MinDistanceFromOtherHazards": 400,
